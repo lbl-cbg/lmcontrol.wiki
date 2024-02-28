@@ -30,7 +30,7 @@ The first command is `prep-viz`. This command takes in multiple `all_processed.n
 lmcontrol prep-viz viz_pkg.npz segmented_images/all_processed.npz other_segmented_images/all_processed.npz
 ```
 
-`prep-viz` works by computing a 3D embedding with [UMAP](https://umap-learn.readthedocs.io/en/latest/). You can compute a 2D embedding by passing in the `-2/--two-dim` flag. Although UMAP is relatively fast and very good at keeping memory requirements low, this step can take awhile for many images.
+`prep-viz` works by computing a 3D embedding with [UMAP](https://umap-learn.readthedocs.io/en/latest/). You can compute a 2D embedding by passing in the `-2/--two-dim` flag. Although UMAP is relatively fast and very good at keeping memory requirements low, this step can take awhile if you have many images.
 
 This will output a visualization package to `viz_pkg.npz` that includes the embeddings to visualize, with any metadata found in the `all_processed.npz` files. 
 
