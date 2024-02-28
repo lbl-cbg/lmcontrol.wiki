@@ -49,7 +49,8 @@ This relies on the [Dash](https://dash.plotly.com/) for creating an interactive 
 ```
 Dash is running on http://127.0.0.1:8050/
 
- * Serving Flask app 'lmcontrol.viz.interactive_viz'
+ * Serving Flask app 'LMControl Viz'
+ * Debug mode: on
 ```
 
 You can now point your browser at the provided URL and begin browsing your data!
