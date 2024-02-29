@@ -1,1 +1,1 @@
-THIS IS A FOOTER
+Light Microscopy Control
