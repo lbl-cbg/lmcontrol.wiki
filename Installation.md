@@ -5,7 +5,7 @@ The easiest way to install the code in this package is using pip. If you are usi
 If you simply want to use the interactive visualizer or crop images, the simplest way to do that will be with the following command:
 
 ```
-pip install git+http://github.com/lbl-cbg/lmcontrol.git@47c4113174b7db15de7dbd199bf6b7a8863bfa94
+pip install git+https://github.com/lbl-cbg/lmcontrol.git@0.0.1
 ```
 
 ### Other uses
